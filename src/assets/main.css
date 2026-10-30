@@ -350,6 +350,56 @@ h1 em {
   font: 10px var(--mono);
 }
 
+.refresh-button {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--cyan);
+  font: 10px var(--mono);
+  letter-spacing: .4px;
+  transition: border-color .2s, background .2s;
+}
+
+.refresh-button:hover:not(:disabled) {
+  border-color: var(--purple);
+  background: #383449;
+}
+
+.refresh-button:disabled {
+  opacity: .5;
+  cursor: wait;
+}
+
+.api-message {
+  margin: 0 22px 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--cyan);
+  font: 11px var(--mono);
+  line-height: 1.6;
+}
+
+.api-error {
+  border-color: #ff5555;
+  color: #ff7979;
+}
+
+.api-message button {
+  margin-left: 10px;
+  padding: 5px 9px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.api-message button:hover {
+  background: rgb(255 255 255 / 5%);
+}
+
 .table-scroll {
   overflow-x: auto;
 }
@@ -533,6 +583,15 @@ tbody td {
 
   .sort-control select {
     flex: 1;
+  }
+
+  .refresh-button {
+    width: 100%;
+  }
+
+  .api-message {
+    margin-right: 14px;
+    margin-left: 14px;
   }
 
   .table-header {
